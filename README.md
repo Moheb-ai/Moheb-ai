@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Moheb 👋
 
-<!--
-**Moheb-ai/Moheb-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Python Backend & AI Developer  
+🚀 Interested in AI automation and backend systems  
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Python
+- Backend Development
+- REST APIs
+- AI & Automation
+- JavaScript, HTML, CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projects
+- AI Resume Analyzer – Python-based resume analysis tool
+- Hand Tracking System – Real-time tracking using Python
+- Backend REST API – Scalable API services
+- JavaScript Calculator Web App
+
+## 🌍 Goals
+- Build real-world AI applications
+- Work as a remote freelancer
+- Deliver clean and scalable code
+
+📫 Contact: Upwork | GitHub
