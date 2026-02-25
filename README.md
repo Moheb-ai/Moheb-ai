@@ -4,6 +4,9 @@
 🚀 Interested in AI automation and backend systems  
 
 ## 🔧 Skills
+- HTML & CSS
+- JS
+- Frontend Developer
 - Python
 - Backend Development
 - REST APIs
